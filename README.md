@@ -11,21 +11,21 @@
 
 ## Tentang Proyek
 
-**Beringin Smart** adalah aplikasi web dan mobile responsif untuk pelaporan serta penanganan kendala sarana dan prasarana sekolah. Siswa dapat mengirimkan tiket pengaduan dan memantau statusnya, sementara petugas/admin sarpras dapat meninjau seluruh laporan dan menandainya selesai.
+**Beringin Smart** adalah aplikasi web responsif untuk pelaporan dan penanganan kendala sarana dan prasarana sekolah. Siswa dapat mengirim laporan kerusakan fasilitas dan memantau statusnya, sementara admin/petugas dapat melihat laporan yang masuk, memeriksa detailnya, serta memperbarui status penanganan.
 
 ---
 
 ## Struktur Direktori
 
-```
+```bash
 meisya/
-├── beringin-frontend/           # Frontend (Ionic 9 + React 19 + TypeScript + Vite)
+├── beringin-smart/              # Frontend (Ionic React + TypeScript + Vite)
 │   ├── src/
-│   │   ├── pages/               # Login, Register, Siswa, Admin, Detail, Laporan, Home
+│   │   ├── pages/               # Login, Siswa, Admin, Detail, Laporan, Home
 │   │   ├── context/             # LaporanContext.tsx
-│   │   ├── services/            # api.ts (Axios + Sanctum Bearer Token)
+│   │   ├── services/            # api.ts (Axios + Bearer Token)
 │   │   ├── theme/               # variables.css
-│   │   └── types/               # laporan.ts
+│   │   └── types/               # Tipe data laporan
 │   └── package.json
 │
 ├── beringin-backend/            # Backend API (Laravel + Laravel Sanctum)
@@ -33,9 +33,9 @@ meisya/
 │   │   ├── Http/Controllers/    # AuthController.php, LaporanController.php
 │   │   └── Models/              # User.php, Laporan.php
 │   ├── database/
-│   │   ├── migrations/          # Migrasi tabel users, laporan, personal_access_tokens
-│   │   └── seeders/             # DatabaseSeeder.php
-│   ├── routes/api.php           # Endpoint REST API & Middleware Sanctum
+│   │   ├── migrations/          # Struktur tabel database
+│   │   └── seeders/             # Data awal database
+│   ├── routes/api.php           # Endpoint REST API
 │   └── config/cors.php          # Konfigurasi CORS
 │
 ├── screenshots/                 # Dokumentasi tangkapan layar aplikasi
@@ -49,35 +49,86 @@ meisya/
 
 ### 1. Setup Backend (`beringin-backend`)
 
+Pastikan MySQL pada Laragon sudah aktif, kemudian buka terminal:
+
 ```bash
 cd beringin-backend
 composer install
-cp .env.example .env
-php artisan key:generate
-php artisan migrate:fresh --seed
-php artisan serve --port=8001
 ```
 
-API aktif di: `http://127.0.0.1:8001/api` (bisa diubah lewat env `VITE_API_URL` di frontend).
+Atur konfigurasi database pada file `.env`:
 
-### 2. Setup Frontend (`beringin-frontend`)
+```env
+APP_URL=http://localhost:8000
+
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=beringin_smart_db
+DB_USERNAME=root
+DB_PASSWORD=
+```
+
+Jalankan perintah:
+
+```bash
+php artisan key:generate
+php artisan migrate
+php artisan serve
+```
+
+API aktif di:
+
+`http://127.0.0.1:8000/api`
+
+### 2. Setup Frontend (`beringin-smart`)
 
 Buka terminal baru:
 
 ```bash
-cd beringin-frontend
+cd beringin-smart
 npm install
-npm run dev
+ionic serve
 ```
 
-Aplikasi web aktif di: `http://localhost:5173`
+Aplikasi web aktif di:
+
+`http://localhost:8100`
+
+Frontend terhubung ke backend melalui konfigurasi API pada `src/services/api.ts`:
+
+```typescript
+http://127.0.0.1:8000/api
+```
 
 ---
 
-## Akun Uji Coba Bawaan (Seeder)
+## Akun Login
 
-| Peran (Role) | Email | Password | Akses |
+Berikut akun yang digunakan untuk mengakses aplikasi Beringin Smart:
+
+| Pengguna | Email | Password | Role |
 | :--- | :--- | :--- | :--- |
-| **Petugas Sarpras** | `petugas@beringin.sch.id` | `password123` | Dashboard Petugas (`/admin`), lihat semua laporan & tandai selesai. |
-| **Admin Sarpras** | `admin@beringin.sch.id` | `password123` | Dashboard Petugas (`/admin`), kelola laporan & ubah status. |
-| **Siswa** | `siswa@beringin.sch.id` | `password123` | Portal Siswa (`/siswa`), buat pengaduan baru & pantau status. |
+
+| **Admin** | `admin@gmail.com` | `Admin12345` | Admin |
+| **Siswa** | `siswa@gmail.com` | `Siswa12345` | Siswa |
+| **Meisya** | `meisya@gmail.com` | `Meisya12345` | Siswa |
+
+Setiap akun memiliki akses sesuai role yang digunakan dalam aplikasi.
+
+---
+
+## Alur Penggunaan
+
+1. Pengguna membuka aplikasi melalui browser.
+2. Pengguna login menggunakan akun yang tersedia.
+3. Sistem mengarahkan pengguna sesuai role.
+4. Siswa dapat mengirim laporan dan memantau statusnya.
+5. Admin/Petugas dapat melihat laporan yang masuk.
+6. Admin/Petugas memperbarui status laporan sesuai penanganannya.
+
+---
+
+**Beringin Smart**  
+*School Facility Reporting System*  
+SMK Negeri 1 Beringin
