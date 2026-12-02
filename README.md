@@ -109,7 +109,6 @@ Berikut akun yang digunakan untuk mengakses aplikasi Beringin Smart:
 
 | Pengguna | Email | Password | Role |
 | :--- | :--- | :--- | :--- |
-
 | **Admin** | `admin@gmail.com` | `Admin12345` | Admin |
 | **Siswa** | `siswa@gmail.com` | `Siswa12345` | Siswa |
 | **Meisya** | `meisya@gmail.com` | `Meisya12345` | Siswa |
