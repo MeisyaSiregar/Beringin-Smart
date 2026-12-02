@@ -1,0 +1,577 @@
+
+/* =====================================
+   BERINGIN SMART - ADMIN DASHBOARD
+   THEME: BURGUNDY / MAROON / DUSTY PINK
+===================================== */
+
+.admin-dashboard {
+  --background: #210b16;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* =====================================
+   HEADER
+===================================== */
+
+.admin-header ion-toolbar {
+  --background: #260d19;
+  --color: #ffffff;
+  --min-height: 68px;
+  padding: 5px 15px;
+  border-bottom: 1px solid rgba(225, 145, 174, 0.12);
+}
+
+.admin-header ion-title {
+  color: #ffffff;
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+/* =====================================
+   BACKGROUND CONTENT
+===================================== */
+
+.admin-content {
+  --background: #210b16;
+}
+
+.admin-content::part(background) {
+  background:
+    radial-gradient(
+      circle at 10% 5%,
+      rgba(116, 34, 67, 0.22),
+      transparent 35%
+    ),
+    radial-gradient(
+      circle at 90% 90%,
+      rgba(100, 29, 57, 0.18),
+      transparent 35%
+    ),
+    linear-gradient(
+      135deg,
+      #210b16,
+      #2c101e,
+      #1c0912
+    );
+}
+
+.admin-container {
+  width: 100%;
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 30px 22px 45px;
+  box-sizing: border-box;
+}
+
+/* =====================================
+   HERO
+===================================== */
+
+.admin-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 40px 38px;
+  margin-bottom: 32px;
+  border-radius: 23px;
+
+  background: linear-gradient(
+    120deg,
+    #48172c,
+    #67233f,
+    #853653
+  );
+
+  color: #ffffff;
+
+  border: 1px solid rgba(239, 174, 197, 0.16);
+
+  box-shadow:
+    0 15px 35px rgba(0, 0, 0, 0.25);
+}
+
+.admin-hero::after {
+  content: '';
+  position: absolute;
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.045);
+  right: -55px;
+  top: -100px;
+  pointer-events: none;
+}
+
+.admin-hero::before {
+  content: '';
+  position: absolute;
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.04);
+  right: 120px;
+  bottom: -90px;
+  pointer-events: none;
+}
+
+.admin-hero h1 {
+  position: relative;
+  z-index: 1;
+  font-size: 32px;
+  font-weight: 800;
+  margin: 12px 0;
+  color: #ffffff;
+}
+
+.admin-hero p {
+  position: relative;
+  z-index: 1;
+  max-width: 620px;
+  font-size: 14px;
+  line-height: 1.9;
+  color: #e9c8d4;
+}
+
+.admin-label {
+  position: relative;
+  z-index: 1;
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #f0a9c1;
+}
+
+/* =====================================
+   SECTION HEADING
+===================================== */
+
+.admin-section-heading {
+  margin: 30px 0 18px;
+}
+
+.admin-section-heading h2 {
+  color: #f4dce5;
+  font-size: 21px;
+  font-weight: 800;
+  margin: 0 0 6px;
+}
+
+.admin-section-heading p {
+  color: #b99aa8;
+  font-size: 13px;
+  margin: 0;
+}
+
+/* =====================================
+   STATISTIK
+===================================== */
+
+.admin-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  width: 100%;
+  margin-bottom: 30px;
+}
+
+.admin-stat-card {
+  box-sizing: border-box;
+  min-width: 0;
+  min-height: 155px;
+  padding: 23px;
+  border-radius: 19px;
+  position: relative;
+  overflow: hidden;
+
+  background: linear-gradient(
+    145deg,
+    #42182b,
+    #30101f
+  );
+
+  border: 1px solid rgba(221, 143, 170, 0.18);
+
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.18);
+
+  transition: 0.3s ease;
+}
+
+.admin-stat-card:hover {
+  transform: translateY(-5px);
+
+  border-color: rgba(231, 157, 184, 0.42);
+
+  box-shadow: 0 13px 28px rgba(0, 0, 0, 0.28);
+}
+
+.admin-stat-card span {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #d6b4c1;
+}
+
+.admin-stat-card h2 {
+  font-size: 32px;
+  font-weight: 800;
+  color: #ffffff;
+  margin: 12px 0 0;
+}
+
+.admin-stat-icon {
+  width: 43px;
+  height: 43px;
+  border-radius: 13px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-bottom: 13px;
+  font-size: 21px;
+
+  background: rgba(222, 139, 169, 0.14);
+  color: #e8a4bd;
+}
+
+.admin-stat-total {
+  border-top: 3px solid #c66b8e;
+}
+
+.admin-stat-wait {
+  border-top: 3px solid #d9aa70;
+}
+
+.admin-stat-process {
+  border-top: 3px solid #bd80a0;
+}
+
+.admin-stat-done {
+  border-top: 3px solid #78b69b;
+}
+
+/* =====================================
+   TOMBOL AKSI
+===================================== */
+
+.admin-action {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 25px 0 30px;
+}
+
+.admin-refresh {
+  --background: linear-gradient(
+    110deg,
+    #a74669,
+    #742640
+  );
+
+  --background-hover: #b95679;
+  --color: #ffffff;
+  --border-radius: 12px;
+  --box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+
+  height: 46px;
+  font-weight: 700;
+  text-transform: none;
+}
+
+.admin-logout {
+  --background: #351321;
+  --background-hover: #4a1b30;
+  --color: #e8b2c5;
+  --border-color: #784057;
+  --border-style: solid;
+  --border-width: 1px;
+  --border-radius: 12px;
+
+  height: 46px;
+  font-weight: 700;
+  text-transform: none;
+}
+
+/* =====================================
+   KARTU LAPORAN
+===================================== */
+
+.admin-report-card {
+  display: block;
+  width: 100%;
+  margin: 0 0 19px;
+  border-radius: 19px;
+  overflow: hidden;
+
+  background: linear-gradient(
+    145deg,
+    #351421,
+    #28101b
+  );
+
+  border: 1px solid rgba(222, 145, 172, 0.16);
+
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.20);
+
+  transition: 0.3s ease;
+}
+
+.admin-report-card:hover {
+  transform: translateY(-3px);
+
+  border-color: rgba(222, 145, 172, 0.35);
+
+  box-shadow: 0 13px 28px rgba(0, 0, 0, 0.28);
+}
+
+.admin-report-card ion-card-content {
+  padding: 25px;
+}
+
+/* BAGIAN ATAS LAPORAN */
+
+.admin-report-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.admin-report-category {
+  display: block;
+  color: #d18ba5;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  margin-bottom: 8px;
+}
+
+.admin-report-top h2 {
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 800;
+  margin: 0;
+}
+
+/* BADGE STATUS */
+
+.admin-report-card ion-badge {
+  border-radius: 9px;
+  padding: 8px 12px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* INFORMASI LAPORAN */
+
+.admin-report-info {
+  padding: 17px 18px;
+  border-radius: 14px;
+
+  background: rgba(104, 39, 64, 0.24);
+
+  border: 1px solid rgba(222, 145, 172, 0.10);
+}
+
+.admin-report-info p {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+
+  color: #dfc3ce;
+  font-size: 14px;
+  line-height: 1.8;
+
+  margin: 10px 0;
+  overflow-wrap: anywhere;
+}
+
+.admin-report-info strong {
+  color: #d990aa;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.admin-report-info span {
+  color: #e7d2db;
+}
+
+/* =====================================
+   TOMBOL SELESAI
+===================================== */
+
+.admin-complete-button {
+  --background: linear-gradient(
+    110deg,
+    #a74669,
+    #742640
+  );
+
+  --background-hover: #b95679;
+  --color: #ffffff;
+  --border-radius: 11px;
+  --box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+
+  height: 46px;
+  margin-top: 18px;
+
+  font-weight: 700;
+  font-size: 13px;
+  text-transform: none;
+}
+
+/* =====================================
+   PESAN ERROR
+===================================== */
+
+.admin-error {
+  padding: 15px 18px;
+  margin: 15px 0;
+  border-radius: 12px;
+
+  background: rgba(190, 65, 79, 0.12);
+  border: 1px solid rgba(215, 91, 108, 0.3);
+  border-left: 4px solid #d75b6c;
+
+  color: #f2b2bb;
+  font-size: 13px;
+}
+
+/* =====================================
+   DATA KOSONG
+===================================== */
+
+.admin-empty {
+  text-align: center;
+  padding: 55px 20px;
+  border-radius: 19px;
+
+  background: linear-gradient(
+    135deg,
+    #3a1728,
+    #29101d
+  );
+
+  border: 1px solid rgba(222, 145, 172, 0.16);
+}
+
+.admin-empty-icon {
+  font-size: 38px;
+  color: #d990aa;
+  margin-bottom: 12px;
+}
+
+.admin-empty h3 {
+  color: #f4dce5;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.admin-empty p {
+  color: #bd9eac;
+  font-size: 13px;
+}
+
+/* =====================================
+   LOADING
+===================================== */
+
+.admin-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  padding: 45px;
+  color: #e2a0b8;
+}
+
+.admin-loading ion-spinner {
+  color: #d990aa;
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+.admin-footer {
+  text-align: center;
+  margin-top: 40px;
+  padding: 25px;
+
+  border-top: 1px solid rgba(222, 145, 172, 0.15);
+}
+
+.admin-footer h3 {
+  color: #e8b2c5;
+  font-weight: 800;
+  font-size: 17px;
+}
+
+.admin-footer p {
+  color: #b99aa8;
+  font-size: 12px;
+}
+
+/* =====================================
+   RESPONSIVE TABLET
+===================================== */
+
+@media (max-width: 900px) {
+  .admin-stat-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* =====================================
+   RESPONSIVE HP
+===================================== */
+
+@media (max-width: 600px) {
+  .admin-container {
+    padding: 18px 13px 30px;
+  }
+
+  .admin-hero {
+    padding: 28px 23px;
+    border-radius: 18px;
+  }
+
+  .admin-hero h1 {
+    font-size: 25px;
+  }
+
+  .admin-section-heading h2 {
+    font-size: 19px;
+  }
+
+  .admin-stat-card {
+    padding: 17px;
+    min-height: 135px;
+  }
+
+  .admin-stat-card h2 {
+    font-size: 27px;
+  }
+
+  .admin-report-card ion-card-content {
+    padding: 18px;
+  }
+
+  .admin-report-top {
+    flex-direction: column;
+  }
+
+  .admin-action ion-button {
+    flex: 1 1 100%;
+  }
+}
+
+@media (max-width: 360px) {
+  .admin-stat-grid {
+    grid-template-columns: 1fr;
+  }
+}

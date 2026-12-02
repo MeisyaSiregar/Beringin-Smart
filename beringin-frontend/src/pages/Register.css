@@ -1,0 +1,140 @@
+
+    /* ===== REGISTER FULL BLUE JEANS ===== */
+
+    .login-page {
+    --background: #000000;
+    background: #000000 !important;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    }
+
+
+            .login-wrapper {
+        min-height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 25px 18px;
+
+        background:
+            radial-gradient(circle at top left, #4b104b, transparent 45%),
+            radial-gradient(circle at bottom right, #244665, transparent 45%),
+            #250811;
+        }
+
+
+    .register-card {
+    max-width: 460px;
+    background: #172b40;
+    border: 1px solid rgba(140,180,220,0.2);
+
+    box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+    }
+
+    .register-card .bs-logo {
+    background: linear-gradient(135deg, #426b91, #244665);
+    }
+
+    .register-card .bs-brand-name span {
+    color: #91c4ed;
+    }
+
+    .register-card .login-heading h1 {
+    color: white;
+    }
+
+    .register-card .login-heading p {
+    color: #c0d2e3;
+    }
+
+    .register-card .login-heading span {
+    color: #91c4ed;
+    }
+
+    /* FORM REGISTER */
+
+    .register-card .login-field {
+    margin-bottom: 15px;
+    }
+
+    .register-card .login-item {
+    --background: #213e5a;
+    --color: white;
+    --border-radius: 13px;
+    --padding-start: 15px;
+    --inner-padding-end: 15px;
+
+    min-height: 75px;
+    border: 1px solid #426b91;
+    border-radius: 13px;
+    transition: 0.25s ease;
+    }
+
+    .register-card .login-item:focus-within {
+    border-color: #91c4ed;
+    box-shadow: 0 0 13px rgba(100,160,210,0.3);
+    }
+
+    .register-card .login-item ion-label {
+    color: #dceafa !important;
+    }
+
+    .register-card .login-item ion-input {
+    --color: white;
+    --placeholder-color: #a9c1d9;
+    --placeholder-opacity: 1;
+    }
+
+    /* TOMBOL REGISTER */
+
+    .register-card .login-button {
+    --background: linear-gradient(100deg, #426b91, #244665);
+    --background-hover: #578bb7;
+    --color: white;
+    --border-radius: 13px;
+    --box-shadow: 0 8px 22px rgba(0,0,0,0.3);
+
+    height: 51px;
+    margin-top: 20px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    }
+
+    .register-card .login-button:hover {
+    transform: translateY(-3px);
+    filter: brightness(1.15);
+    }
+
+    /* LINK LOGIN */
+
+    .register-card .register-section p {
+    color: #c0d2e3;
+    }
+
+    .register-card .register-button {
+    --color: #91c4ed;
+    font-weight: 750;
+    text-transform: none;
+    }
+
+    /* FOOTER */
+
+    .register-card .login-footer {
+    border-top: 1px solid rgba(145,196,237,0.2);
+    }
+
+    .register-card .login-footer p {
+    color: #a9c1d9;
+    }
+
+    .register-card .login-footer span {
+    color: #91c4ed;
+    }
+
+    @media (max-width: 480px) {
+    .register-card ion-card-content {
+        padding: 24px 18px;
+    }
+    }

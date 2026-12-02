@@ -1,0 +1,337 @@
+
+/* =====================================
+   BERINGIN SMART - LOGIN MAROON THEME
+===================================== */
+
+.login-page {
+  --background: #210d18;
+  background: #210d18;
+}
+
+/* BACKGROUND */
+
+.login-wrapper {
+  min-height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 45px 20px;
+
+  background:
+    radial-gradient(
+      circle at 15% 15%,
+      rgba(139, 64, 94, 0.16),
+      transparent 35%
+    ),
+    radial-gradient(
+      circle at 85% 85%,
+      rgba(115, 43, 73, 0.18),
+      transparent 35%
+    ),
+    linear-gradient(
+      145deg,
+      #210d18,
+      #2b111f 55%,
+      #210d18
+    );
+}
+
+/* CONTAINER */
+
+.login-container {
+  width: 100%;
+  max-width: 440px;
+  margin: auto;
+  animation: loginAppear 0.6s ease;
+}
+
+@keyframes loginAppear {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* BRAND */
+
+.login-brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  margin-bottom: 24px;
+}
+
+.login-brand p {
+  color: #e4a6bf;
+  font-size: 12px;
+  font-weight: 850;
+  letter-spacing: 3px;
+  margin: 0;
+}
+
+.brand-line {
+  width: 30px;
+  height: 1px;
+  background: #94516e;
+}
+
+/* CARD */
+
+.login-card {
+  width: 100%;
+  margin: 0;
+  border-radius: 23px;
+
+  background: linear-gradient(
+    145deg,
+    #351724,
+    #2a111e
+  );
+
+  border: 1px solid rgba(206, 135, 166, 0.17);
+
+  box-shadow:
+    0 20px 60px rgba(0, 0, 0, 0.30),
+    inset 0 1px 0 rgba(255, 255, 255, 0.025);
+}
+
+.login-card ion-card-content {
+  padding: 35px 30px 27px;
+}
+
+/* LOGO SEKOLAH */
+
+.school-logo-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 23px;
+}
+
+.school-logo {
+  width: 94px;
+  height: 94px;
+  object-fit: contain;
+  padding: 8px;
+
+  background: #f8f2f4;
+  border-radius: 22px;
+
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* HEADING */
+
+.login-heading {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.login-subtitle {
+  color: #c47d9c;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.login-heading h1 {
+  color: #f8edf2;
+  font-size: 27px;
+  font-weight: 850;
+  margin: 12px 0 10px;
+}
+
+.login-heading p {
+  color: #c9aab8;
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* DIVIDER */
+
+.login-divider {
+  height: 1px;
+  background: rgba(210, 145, 174, 0.15);
+  margin: 23px 0;
+}
+
+/* INPUT FIELD */
+
+.login-field {
+  margin-bottom: 17px;
+}
+
+.login-item {
+  --background: #24101b;
+  --color: #f7eaf0;
+  --border-radius: 12px;
+  --padding-start: 15px;
+  --inner-padding-end: 15px;
+  --min-height: 83px;
+
+  border: 1px solid #593044;
+  border-radius: 12px;
+
+  transition: border-color 0.25s ease,
+              box-shadow 0.25s ease;
+}
+
+.login-item:focus-within {
+  border-color: #c17b9b;
+  box-shadow: 0 0 0 3px rgba(193, 123, 155, 0.10);
+}
+
+.login-item ion-label {
+  color: #d9a8bd !important;
+  font-size: 12px;
+  font-weight: 750;
+  margin-bottom: 8px;
+}
+
+.login-item ion-input {
+  --color: #f8edf2;
+  --placeholder-color: #9d7c8c;
+  --placeholder-opacity: 1;
+
+  font-size: 13px;
+  min-height: 36px;
+}
+
+/* ERROR */
+
+.login-error {
+  padding: 12px 14px;
+  margin: 5px 0 12px;
+
+  color: #ffc2cd;
+  background: rgba(183, 63, 89, 0.12);
+
+  border: 1px solid rgba(220, 105, 130, 0.25);
+  border-radius: 10px;
+
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* LOGIN BUTTON */
+
+.login-button {
+  --background: linear-gradient(
+    110deg,
+    #a85e7e,
+    #87415f
+  );
+
+  --background-hover: #ad6987;
+  --background-activated: #783751;
+  --color: #ffffff;
+  --border-radius: 12px;
+
+  --box-shadow: 0 8px 20px rgba(0, 0, 0, 0.22);
+
+  height: 49px;
+  margin: 22px 0 0;
+
+  font-size: 12px;
+  font-weight: 850;
+  letter-spacing: 1.5px;
+
+  transition: filter 0.25s ease;
+}
+
+.login-button:hover {
+  filter: brightness(1.12);
+}
+
+.login-button:disabled {
+  opacity: 0.55;
+}
+
+/* INFORMATION */
+
+.login-information {
+  text-align: center;
+  margin-top: 19px;
+}
+
+.login-information p {
+  color: #ae8b9b;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+/* FOOTER */
+
+.login-footer {
+  margin-top: 27px;
+  padding-top: 21px;
+
+  text-align: center;
+  border-top: 1px solid rgba(210, 145, 174, 0.14);
+}
+
+.login-footer p {
+  color: #d89ab4;
+  font-size: 11px;
+  font-weight: 850;
+  letter-spacing: 2px;
+  margin: 0 0 7px;
+}
+
+.login-footer span {
+  display: block;
+  color: #bda0ae;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.login-footer small {
+  display: block;
+  color: #856879;
+  font-size: 9px;
+  margin-top: 9px;
+}
+
+/* LOADING */
+
+ion-loading {
+  --background: #351724;
+  --color: #f8edf2;
+  --spinner-color: #d89ab4;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 480px) {
+  .login-wrapper {
+    padding: 25px 16px;
+  }
+
+  .login-card ion-card-content {
+    padding: 29px 21px 23px;
+  }
+
+  .school-logo {
+    width: 85px;
+    height: 85px;
+  }
+
+  .login-heading h1 {
+    font-size: 24px;
+  }
+}
+
+@media (max-height: 700px) {
+  .login-wrapper {
+    align-items: flex-start;
+    padding-top: 22px;
+    padding-bottom: 22px;
+  }
+}

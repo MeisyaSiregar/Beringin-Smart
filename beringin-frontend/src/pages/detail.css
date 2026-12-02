@@ -1,0 +1,445 @@
+
+    /* =================================
+    BASE DETAIL PAGE
+    ================================= */
+
+    .detail-page {
+    font-family: 'Inter', sans-serif;
+    }
+
+    .detail-header ion-toolbar {
+    --min-height: 60px;
+    }
+
+    .detail-content {
+    --padding-top: 30px;
+    --padding-bottom: 30px;
+    }
+
+    .detail-container {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 15px;
+    }
+
+    .detail-heading {
+    margin: 10px 0 25px;
+    }
+
+    .detail-overline {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    }
+
+    .detail-heading h1 {
+    font-size: 27px;
+    font-weight: 800;
+    margin: 8px 0;
+    }
+
+    .detail-heading p {
+    font-size: 13px;
+    line-height: 1.6;
+    }
+
+    .detail-card {
+    margin: 0;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.08);
+    }
+
+    .detail-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 18px 22px;
+    }
+
+    .detail-category {
+    font-size: 12px;
+    font-weight: 700;
+    }
+
+    .detail-status {
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    }
+
+    .status-done {
+    background: #d1fae5;
+    color: #047857;
+    }
+
+    .status-process {
+    background: #fef3c7;
+    color: #b45309;
+    }
+
+    .status-wait {
+    background: #e0e7ff;
+    color: #4338ca;
+    }
+
+    .detail-card ion-card-content {
+    padding: 24px;
+    }
+
+    .detail-location {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    margin-bottom: 25px;
+    }
+
+    .detail-location > ion-icon {
+    font-size: 23px;
+    margin-top: 3px;
+    }
+
+    .detail-location span,
+    .detail-info-item span {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .5px;
+    margin-bottom: 6px;
+    }
+
+    .detail-location h2 {
+    font-size: 22px;
+    font-weight: 800;
+    margin: 0;
+    }
+
+    .detail-description {
+    margin-bottom: 24px;
+    }
+
+    .detail-description > span {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 11px;
+    font-weight: 800;
+    margin-bottom: 10px;
+    }
+
+    .detail-description > span ion-icon {
+    font-size: 17px;
+    }
+
+    .detail-description p {
+    padding: 16px;
+    border-radius: 12px;
+    line-height: 1.7;
+    font-size: 14px;
+    margin: 0;
+    }
+
+    .detail-information {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    padding: 18px;
+    border-radius: 13px;
+    }
+
+    .detail-info-item {
+    display: flex;
+    gap: 9px;
+    align-items: flex-start;
+    }
+
+    .detail-info-item > ion-icon {
+    font-size: 18px;
+    margin-top: 2px;
+    }
+
+    .detail-info-item strong {
+    display: block;
+    font-size: 13px;
+    line-height: 1.5;
+    }
+
+    .detail-role-info {
+    display: flex;
+    gap: 9px;
+    align-items: center;
+    padding: 15px;
+    margin-top: 22px;
+    border-radius: 12px;
+    font-size: 12px;
+    line-height: 1.6;
+    }
+
+    .detail-role-info ion-icon {
+    font-size: 20px;
+    flex-shrink: 0;
+    }
+
+    .detail-complete-button {
+    margin-top: 20px;
+    height: 50px;
+    font-weight: 800;
+    --border-radius: 12px;
+    }
+
+    .detail-finished {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    font-weight: 700;
+    font-size: 13px;
+    }
+
+    .detail-finished ion-icon {
+    vertical-align: middle;
+    margin-right: 7px;
+    }
+
+    .detail-footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+    padding: 30px 10px 15px;
+    text-align: center;
+    font-size: 11px;
+    }
+
+    .detail-footer strong {
+    letter-spacing: 1.5px;
+    }
+
+    .detail-footer small {
+    opacity: .7;
+    }
+
+    .detail-not-found {
+    text-align: center;
+    padding: 80px 20px;
+    }
+
+
+    /* =================================
+    SISWA - MAROON DARK
+    ================================= */
+
+    .detail-student {
+    --background: #160a10;
+    background: #160a10;
+    }
+
+    .detail-student .detail-header ion-toolbar {
+    --background: #260e1a;
+    --color: #fff0f5;
+    }
+
+    .detail-student .detail-content {
+    --background: linear-gradient(
+        140deg,
+        #190a13 0%,
+        #321020 55%,
+        #130a12 100%
+    );
+    color: #fff0f5;
+    }
+
+    .detail-student .detail-overline {
+    color: #d88ba9;
+    }
+
+    .detail-student .detail-heading h1 {
+    color: #fff0f5;
+    }
+
+    .detail-student .detail-heading p {
+    color: #c4a5b4;
+    }
+
+    .detail-student .detail-card {
+    background: #28111d;
+    border: 1px solid #51263b;
+    }
+
+    .detail-student .detail-card-top {
+    background: #351426;
+    border-bottom: 1px solid #51263b;
+    }
+
+    .detail-student .detail-category {
+    color: #f1a9c5;
+    }
+
+    .detail-student .detail-location > ion-icon,
+    .detail-student .detail-description > span ion-icon {
+    color: #e49ab7;
+    }
+
+    .detail-student .detail-location span,
+    .detail-student .detail-info-item span {
+    color: #bd91a5;
+    }
+
+    .detail-student .detail-location h2 {
+    color: #fff0f5;
+    }
+
+    .detail-student .detail-description p {
+    background: #1d0c16;
+    border: 1px solid #492137;
+    color: #f5dce7;
+    }
+
+    .detail-student .detail-information {
+    background: #351827;
+    border: 1px solid #51263b;
+    }
+
+    .detail-student .detail-info-item ion-icon {
+    color: #d88ba9;
+    }
+
+    .detail-student .detail-info-item strong {
+    color: #fff0f5;
+    }
+
+    .detail-student .detail-role-info {
+    background: #351426;
+    color: #e8bbcc;
+    border: 1px solid #63334b;
+    }
+
+    .detail-student .detail-role-info ion-icon {
+    color: #e49ab7;
+    }
+
+    .detail-student .detail-footer {
+    color: #c9a7b7;
+    }
+
+    .detail-student .detail-not-found {
+    color: #fff0f5;
+    }
+
+
+/* =================================
+   ADMIN / PETUGAS - MAROON DARK
+   ================================= */
+
+.detail-officer {
+  --background: #160a10;
+  background: #160a10;
+}
+
+.detail-officer .detail-header ion-toolbar {
+  --background: #260e1a;
+  --color: #fff0f5;
+}
+
+.detail-officer .detail-content {
+  --background: linear-gradient(
+    140deg,
+    #190a13 0%,
+    #321020 55%,
+    #130a12 100%
+  );
+  color: #fff0f5;
+}
+
+.detail-officer .detail-overline {
+  color: #d88ba9;
+}
+
+.detail-officer .detail-heading h1 {
+  color: #fff0f5;
+}
+
+.detail-officer .detail-heading p {
+  color: #c4a5b4;
+}
+
+.detail-officer .detail-card {
+  background: #28111d;
+  border: 1px solid #51263b;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.2);
+}
+
+.detail-officer .detail-card-top {
+  background: #351426;
+  border-bottom: 1px solid #51263b;
+}
+
+.detail-officer .detail-category {
+  color: #f1a9c5;
+}
+
+.detail-officer .detail-location > ion-icon,
+.detail-officer .detail-description > span ion-icon {
+  color: #e49ab7;
+}
+
+.detail-officer .detail-location span,
+.detail-officer .detail-info-item span {
+  color: #bd91a5;
+}
+
+.detail-officer .detail-location h2 {
+  color: #fff0f5;
+}
+
+.detail-officer .detail-description p {
+  background: #1d0c16;
+  border: 1px solid #492137;
+  color: #f5dce7;
+}
+
+.detail-officer .detail-information {
+  background: #351827;
+  border: 1px solid #51263b;
+}
+
+.detail-officer .detail-info-item ion-icon {
+  color: #d88ba9;
+}
+
+.detail-officer .detail-info-item strong {
+  color: #fff0f5;
+}
+
+.detail-officer .detail-role-info {
+  background: #351426;
+  color: #e8bbcc;
+  border: 1px solid #63334b;
+}
+
+.detail-officer .detail-role-info ion-icon {
+  color: #e49ab7;
+}
+
+.detail-officer .detail-complete-button {
+  --background: linear-gradient(110deg, #a72d53, #721b3a);
+  --background-hover: #bd4167;
+  --color: #ffffff;
+  --box-shadow: 0 5px 15px rgba(167, 45, 83, 0.25);
+  --border-radius: 12px;
+}
+
+.detail-officer .detail-finished {
+  background: #d1fae5;
+  color: #047857;
+}
+
+.detail-officer .detail-footer {
+  color: #c9a7b7;
+}
+
+.detail-officer .detail-not-found {
+  color: #fff0f5;
+}

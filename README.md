@@ -1,97 +1,83 @@
 # Beringin Smart
 
-Beringin Smart merupakan aplikasi pelaporan sarana dan prasarana sekolah yang digunakan untuk menyampaikan laporan kerusakan fasilitas dan permasalahan di lingkungan sekolah. Aplikasi ini membantu siswa mengirim laporan dan petugas memantau proses penanganannya.
+> **Sistem Informasi & Portal Pengaduan Sarana Prasarana Sekolah**  
+> *SMK Negeri 1 Beringin • Pengembangan Perangkat Lunak dan Gim (PPLG)*
 
-## Fitur Utama
+[![Ionic React](https://img.shields.io/badge/Frontend-Ionic%20React%20%2B%20Vite-3880ff?style=for-the-badge&logo=ionic)](https://ionicframework.com/)
+[![Laravel Sanctum](https://img.shields.io/badge/Backend-Laravel%20REST%20API-ff2d20?style=for-the-badge&logo=laravel)](https://laravel.com/)
+[![TypeScript](https://img.shields.io/badge/Language-TypeScript-3178c6?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
 
-- Login pengguna.
-- Hak akses berdasarkan role (Siswa dan Petugas).
-- Pengiriman laporan oleh siswa.
-- Melihat riwayat laporan.
-- Pengelolaan laporan oleh petugas.
-- Pembaruan status laporan.
-- Pencarian dan filter laporan.
-- Detail informasi laporan.
+---
 
-## Teknologi yang Digunakan
+## Tentang Proyek
 
-**Frontend**
-- React
-- Ionic Framework
-- TypeScript
-- Vite
-- Axios
+**Beringin Smart** adalah aplikasi web dan mobile responsif untuk pelaporan serta penanganan kendala sarana dan prasarana sekolah. Siswa dapat mengirimkan tiket pengaduan dan memantau statusnya, sementara petugas/admin sarpras dapat meninjau seluruh laporan dan menandainya selesai.
 
-**Backend**
-- Laravel
-- PHP
-- MySQL
-- Laravel Sanctum
+---
 
-## Struktur Folder
+## Struktur Direktori
 
-```bash
-beringin-smart-github/
-├── beringin-backend/   # Backend Laravel
-├── beringin-smart/     # Frontend Ionic React
+```
+meisya/
+├── beringin-frontend/           # Frontend (Ionic 9 + React 19 + TypeScript + Vite)
+│   ├── src/
+│   │   ├── pages/               # Login, Register, Siswa, Admin, Detail, Laporan, Home
+│   │   ├── context/             # LaporanContext.tsx
+│   │   ├── services/            # api.ts (Axios + Sanctum Bearer Token)
+│   │   ├── theme/               # variables.css
+│   │   └── types/               # laporan.ts
+│   └── package.json
+│
+├── beringin-backend/            # Backend API (Laravel + Laravel Sanctum)
+│   ├── app/
+│   │   ├── Http/Controllers/    # AuthController.php, LaporanController.php
+│   │   └── Models/              # User.php, Laporan.php
+│   ├── database/
+│   │   ├── migrations/          # Migrasi tabel users, laporan, personal_access_tokens
+│   │   └── seeders/             # DatabaseSeeder.php
+│   ├── routes/api.php           # Endpoint REST API & Middleware Sanctum
+│   └── config/cors.php          # Konfigurasi CORS
+│
+├── screenshots/                 # Dokumentasi tangkapan layar aplikasi
+├── .gitignore
 └── README.md
 ```
 
-## Instalasi dan Menjalankan Aplikasi
+---
 
-### Backend
+## Panduan Setup & Menjalankan Aplikasi
 
-Masuk ke folder `beringin-backend`, kemudian jalankan:
+### 1. Setup Backend (`beringin-backend`)
 
 ```bash
+cd beringin-backend
 composer install
-```
-
-Atur konfigurasi database pada file `.env`:
-
-```env
-DB_CONNECTION=mysql
-DB_HOST=127.0.0.1
-DB_PORT=3306
-DB_DATABASE=beringin
-DB_USERNAME=root
-DB_PASSWORD=
-```
-
-Jalankan perintah berikut:
-
-```bash
+cp .env.example .env
 php artisan key:generate
-php artisan migrate
-php artisan serve
+php artisan migrate:fresh --seed
+php artisan serve --port=8001
 ```
 
-Backend berjalan di `http://127.0.0.1:8000`.
+API aktif di: `http://127.0.0.1:8001/api` (bisa diubah lewat env `VITE_API_URL` di frontend).
 
-### Frontend
+### 2. Setup Frontend (`beringin-frontend`)
 
-Masuk ke folder `beringin-smart`, kemudian jalankan:
+Buka terminal baru:
 
 ```bash
+cd beringin-frontend
 npm install
 npm run dev
 ```
 
-Buka alamat localhost yang muncul pada terminal.
-
-## Alur Penggunaan
-
-1. Pengguna login menggunakan akun yang tersedia.
-2. Sistem mengarahkan pengguna sesuai role.
-3. Siswa mengirim dan memantau laporan.
-4. Petugas memeriksa laporan yang masuk.
-5. Petugas memperbarui status penanganan laporan.
-
-## Status Proyek
-
-Aplikasi telah terintegrasi antara frontend dan backend dengan fitur login, pengiriman laporan, serta pengelolaan status laporan.
+Aplikasi web aktif di: `http://localhost:5173`
 
 ---
 
-**Beringin Smart**  
-*School Facility Reporting System*
+## Akun Uji Coba Bawaan (Seeder)
+
+| Peran (Role) | Email | Password | Akses |
+| :--- | :--- | :--- | :--- |
+| **Petugas Sarpras** | `petugas@beringin.sch.id` | `password123` | Dashboard Petugas (`/admin`), lihat semua laporan & tandai selesai. |
+| **Admin Sarpras** | `admin@beringin.sch.id` | `password123` | Dashboard Petugas (`/admin`), kelola laporan & ubah status. |
+| **Siswa** | `siswa@beringin.sch.id` | `password123` | Portal Siswa (`/siswa`), buat pengaduan baru & pantau status. |

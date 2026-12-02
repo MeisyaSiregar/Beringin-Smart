@@ -1,0 +1,40 @@
+# Dependencies
+**/node_modules/
+**/vendor/
+
+# Environment files
+**/.env
+**/.env.backup
+**/.env.production
+!**/.env.example
+
+# Database
+**/database/*.sqlite
+**/database/*.sqlite-journal
+
+# Build / Output
+**/dist/
+**/build/
+**/public/build/
+**/public/hot
+**/public/storage
+
+# Testing & Cache
+**/coverage/
+**/.phpunit.cache/
+**/.nx/cache/
+**/.eslintcache
+**/.phpunit.result.cache
+**/bootstrap/cache/*.php
+
+# Logs & Temp
+*.log
+**/storage/logs/*.log
+**/storage/framework/cache/data/*
+**/storage/framework/sessions/*
+**/storage/framework/views/*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
